@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Create a Secure Pay Link — PAYOUT</title>
+  <meta name="description" content="Generate a PAYOUT link to share with your buyer." />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  
+<header class="header">
+  <div class="container nav">
+    <a href="index.html" class="brand">PAYOUT</a>
+    <nav class="grid-tight" style="grid-auto-flow:column;">
+      <a class="btn" href="payout.html">How it works</a>
+      <a class="btn primary" href="start.html">Create Pay Link</a>
+    </nav>
+  </div>
+</header>
+
+  <main class="container section">
+    <h1 class="h1" style="font-size:36px">Create a Secure Pay Link</h1>
+    <p class="sub">Enter details to generate a PAYOUT link you can share with the buyer. (Demo only)</p>
+    <form class="card form" method="get" action="success.html">
+      <div>
+        <label>VIN</label>
+        <input class="input" name="vin" required placeholder="5YJ3E1EA7JF000000" />
+      </div>
+      <div>
+        <label>Price (USD)</label>
+        <input class="input" type="number" name="price" min="1" step="1" required placeholder="37500" />
+      </div>
+      <div>
+        <label>Buyer Email</label>
+        <input class="input" type="email" name="buyerEmail" required placeholder="buyer@email.com" />
+      </div>
+      <div>
+        <label>Buyer Phone (optional)</label>
+        <input class="input" name="buyerPhone" placeholder="(555) 555-1234" />
+      </div>
+      <div>
+        <label>Title status</label>
+        <select class="input" name="titleStatus">
+          <option value="TITLE_IN_HAND">Title in hand</option>
+          <option value="LIEN">Financed (lien)</option>
+        </select>
+        <div class="help">Phase 2 adds split payouts for lien payoff.</div>
+      </div>
+      <button class="btn primary" type="submit">Create PAYOUT Link</button>
+      <p class="notice">PAYOUT provides an escrow‑style checkout powered by Trustap and is not a licensed escrow company.</p>
+    </form>
+  </main>
+  
+<footer class="footer">
+  <div class="container" style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;">
+    <div>© 2025 PAYOUT by Only Used Tesla / OnlyEV</div>
+    <div class="grid-tight" style="grid-auto-flow:column;">
+      <a href="#" class="small">Terms</a>
+      <a href="#" class="small">Privacy</a>
+      <a href="#" class="small">Support</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

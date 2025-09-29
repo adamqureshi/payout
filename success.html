@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PAYOUT link created</title>
+  <meta name="description" content="Share this secure link with your buyer to continue checkout." />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  
+<header class="header">
+  <div class="container nav">
+    <a href="index.html" class="brand">PAYOUT</a>
+    <nav class="grid-tight" style="grid-auto-flow:column;">
+      <a class="btn" href="payout.html">How it works</a>
+      <a class="btn primary" href="start.html">Create Pay Link</a>
+    </nav>
+  </div>
+</header>
+
+  <main class="container section" style="text-align:center">
+    <h1 class="h1" style="font-size:32px">PAYOUT link created 🎉</h1>
+    <p class="sub">Share this secure link with your buyer to continue checkout. (Demo)</p>
+    <p id="link-wrap" style="margin-top:12px">
+      <a id="link" class="btn primary" href="#">Open PAYOUT Link</a>
+    </p>
+    <p id="link-raw" class="small" style="margin-top:10px;word-break:break-all"></p>
+    <script>
+      (function(){ 
+        try {
+          const q = new URLSearchParams(location.search);
+          const vin = q.get("vin") || "5YJ3E1EA7JF000000";
+          const price = q.get("price") || "37500";
+          const checkout = `https://payout.example/checkout/${vin}-${Date.now()}?amount=${encodeURIComponent(price)}`;
+          document.getElementById("link").setAttribute("href", checkout);
+          document.getElementById("link-raw").textContent = checkout;
+        } catch(e) {}
+      })();
+    </script>
+  </main>
+  
+<footer class="footer">
+  <div class="container" style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;">
+    <div>© 2025 PAYOUT by Only Used Tesla / OnlyEV</div>
+    <div class="grid-tight" style="grid-auto-flow:column;">
+      <a href="#" class="small">Terms</a>
+      <a href="#" class="small">Privacy</a>
+      <a href="#" class="small">Support</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
